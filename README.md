@@ -12,7 +12,7 @@
 
 Desenvolvedor focado em **APIs, sistemas web, aplicativos Android e automações**, com projetos próprios **no ar e em uso real**, do código ao servidor Linux.
 
-- 🎓 **Tecnólogo em Análise e Desenvolvimento de Sistemas** pelo **IFMS — Campus Corumbá** (curso concluído, aguardando a colação de grau)
+- 🎓 **Tecnólogo em Análise e Desenvolvimento de Sistemas** pelo **IFMS — Campus Corumbá** 
 - 🛠️ Atuo profissionalmente com **Suporte de TI**: atendimento a usuários, diagnóstico de incidentes, estações de trabalho, conectividade e infraestrutura
 - 📍 Corumbá — Mato Grosso do Sul, Brasil
 
